@@ -52,7 +52,7 @@ It's about the little utilities artists keep open next to them.
 
 ## Time Tracking & Focus / 작업 시간·집중
 
-- [벌써N시 (Beolsseo-N-si)](https://github.com/tmzkdlleaf-bit/beolsseo-n-si) 🆓 🔓 🖥️ — Tracks time actually spent drawing, with pomodoro and a decorative mini window. / 실제로 그림 그린 시간만 기록, 뽀모도로, 꾸미기 미니 창.
+<!-- 비어 있음 — 첫 기여자를 기다리는 칸 -->
 
 ## Brushes & Assets / 브러시·소재
 
