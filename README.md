@@ -49,6 +49,7 @@ It's about the little utilities artists keep open next to them.
 ## Color & Palettes / 색·팔레트
 
 - [Lospec Palette List](https://lospec.com/palette-list) 🆓 🌐 — Large searchable palette database, great for pixel art. / 검색 가능한 팔레트 모음, 도트 작업에 특히 유용.
+- [PixelArtHive Palettes](https://pixelarthive.com/palettes) 🆓 🌐 — Compare fixed pixel art palettes on reference images and download palette files.
 
 ## Time Tracking & Focus / 작업 시간·집중
 
